@@ -1,0 +1,18 @@
+[package]
+name = "cjson-rs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Safe Rust port of Dave Gamble's cJSON"
+license = "MIT"
+publish = false
+
+[lib]
+name = "cjson_rs"
+path = "src/lib.rs"
+
+[dependencies]
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
