@@ -109,6 +109,7 @@ int main(int argc, char **argv) {
     ssize_t read;
     enum { PARSE, LENGTH, STRICT, MINIFY, NUMBER } mode;
     if (argc != 2) return 2;
+    setvbuf(stdout, NULL, _IOLBF, 0);
     if (strcmp(argv[1], "parse") == 0) mode = PARSE;
     else if (strcmp(argv[1], "length") == 0) mode = LENGTH;
     else if (strcmp(argv[1], "strict") == 0) mode = STRICT;
